@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on trnasformer models and deep learning in AI but also side projects include web development, android app development and database management
+I'm currently working on transformer models and deep learning in AI but also side projects include web development, android app development and database management
 
 
 ## 🌐 Socials:
